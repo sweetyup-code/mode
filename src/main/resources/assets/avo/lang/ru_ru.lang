@@ -1,5 +1,12 @@
 item.avo.note.name=Записка
-item.avo.key.name=Ключ-косточка
+item.avo.key.name=Лунный фонарь
 item.avo.treat.name=Печенье Авокадо
 item.avo.fang.name=Клык памяти
 entity.avo.avocado.name=Авокадо
+item.avo.collar.name=Ошейник Авокадо
+item.avo.fur.name=Клок серой шерсти
+item.avo.medal.name=Медальон
+item.avo.bread.name=Хлеб памяти
+item.avo.ribbon.name=Лента Лады
+item.avo.bell.name=Колокольчик Хранителя
+entity.avo.npc.name=Житель Подлунья

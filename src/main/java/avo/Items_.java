@@ -21,7 +21,7 @@ public class Items_ {
         public Key() { setMaxStackSize(1); }
         @Override
         public ActionResult<ItemStack> onItemRightClick(World w, EntityPlayer p, EnumHand h) {
-            if (!w.isRemote) Story.useKey(p);
+            if (!w.isRemote) Story.lantern(p);
             return new ActionResult<>(EnumActionResult.SUCCESS, p.getHeldItem(h));
         }
     }
