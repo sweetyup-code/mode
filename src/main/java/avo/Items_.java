@@ -36,6 +36,14 @@ public class Items_ {
             return new ActionResult<>(EnumActionResult.SUCCESS, p.getHeldItem(h));
         }
     }
+    public static class Journal extends Item {
+        public Journal() { setMaxStackSize(1); }
+        @Override
+        public ActionResult<ItemStack> onItemRightClick(World w, EntityPlayer p, EnumHand h) {
+            if (!w.isRemote) Story.useKey(p);
+            return new ActionResult<>(EnumActionResult.SUCCESS, p.getHeldItem(h));
+        }
+    }
     public static class Fang extends ItemSword {
         public Fang() { super(Item.ToolMaterial.DIAMOND); }
     }

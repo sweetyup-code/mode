@@ -29,13 +29,16 @@ public class Mod_ {
     static final Item COLLAR = plain("collar"), FUR = plain("fur"), MEDAL = plain("medal"),
             BREAD = plain("bread"), RIBBON = plain("ribbon"), BELL = plain("bell");
 
+    static final Item JOURNAL = new Items_.Journal().setRegistryName("avo", "journal");
+
     private static Item plain(String n) { return new Item().setRegistryName("avo", n); }
     private static Item[] all() {
-        return new Item[]{NOTE, KEY, TREAT, FANG, COLLAR, FUR, MEDAL, BREAD, RIBBON, BELL};
+        return new Item[]{NOTE, KEY, TREAT, FANG, COLLAR, FUR, MEDAL, BREAD, RIBBON, BELL, JOURNAL};
     }
 
     @Mod.EventHandler
     public void preInit(FMLPreInitializationEvent e) {
+        Net.init();
         EntityRegistry.registerModEntity(new ResourceLocation("avo", "avocado"), EntityAvocado.class,
                 "avo.avocado", 1, this, 64, 3, true);
         EntityRegistry.registerModEntity(new ResourceLocation("avo", "npc"), Npc.class,
